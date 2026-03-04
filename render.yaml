@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-resume-builder
+    env: python
+<<<<<<< HEAD
+    buildCommand: "pip install -r requirements.txt && python -m spacy download en_core_web_sm"
+    startCommand: "gunicorn app:app --bind 0.0.0.0:$PORT"
+=======
+    buildCommand: "pip install --only-binary :all: -r requirements.txt && python -m spacy download en_core_web_sm"
+    startCommand: "gunicorn app:app"
+>>>>>>> f8eda08ac16183f41ba2df3f3d544d1d0f8ff626

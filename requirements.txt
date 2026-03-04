@@ -1,0 +1,11 @@
+flask
+gunicorn
+<<<<<<< HEAD
+spacy==3.7.2
+=======
+spacy>=3.5.0
+>>>>>>> f8eda08ac16183f41ba2df3f3d544d1d0f8ff626
+scikit-learn
+python-docx
+reportlab
+sentence-transformers
